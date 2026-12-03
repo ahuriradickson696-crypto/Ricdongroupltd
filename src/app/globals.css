@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ricdon-purple: #6c3473;
+  --color-ricdon-black: #111111;
+  --color-ricdon-white: #ffffff;
+  --color-ricdon-slate: #6e6e6e;
+
+  --color-division-ai: #111111;
+  --color-division-music: #6b7f3a;
+  --color-division-film: #b0304a;
+  --color-division-media: #d9822b;
+
+  --font-heading: var(--font-manrope), system-ui, sans-serif;
+  --font-body: var(--font-dm-sans), system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    background-color: #ffffff;
+    color: #111111;
+    font-family: var(--font-body);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.02em;
+  }
+  ::selection {
+    background-color: rgba(108, 52, 115, 0.2);
+  }
+}
+
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+  .text-pretty { text-wrap: pretty; }
+
+  .container-wide {
+    width: 100%;
+    max-width: 80rem;
+    margin-inline: auto;
+    padding-inline: 1.5rem;
+  }
+  @media (min-width: 768px) {
+    .container-wide { padding-inline: 2.5rem; }
+  }
+  @media (min-width: 1024px) {
+    .container-wide { padding-inline: 4rem; }
+  }
+
+  .container-narrow {
+    width: 100%;
+    max-width: 48rem;
+    margin-inline: auto;
+    padding-inline: 1.5rem;
+  }
+
+  .text-display-xl {
+    font-size: clamp(3rem, 8vw, 7rem);
+    line-height: 0.95;
+    letter-spacing: -0.03em;
+  }
+  .text-display-lg {
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    line-height: 1;
+    letter-spacing: -0.02em;
+  }
+  .text-display-md {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+  }
+}
