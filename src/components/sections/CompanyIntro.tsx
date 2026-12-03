@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { motion } from "framer-motion";
 
@@ -30,7 +30,7 @@ export function CompanyIntro() {
             className="lg:col-span-8 lg:pt-4"
           >
             <p className="text-xl leading-relaxed text-ricdon-slate text-pretty md:text-2xl">
-              Ricdon Group Limited is a Uganda-incorporated parent and holding
+              Ricdon Group Limited is a globally positioned parent and holding
               company developing interconnected technology and creative businesses
               across artificial intelligence, music, film and media.
             </p>

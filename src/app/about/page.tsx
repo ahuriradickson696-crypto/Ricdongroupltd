@@ -6,14 +6,14 @@ import { HeroImage } from "@/components/ui/HeroImage";
 export const metadata = {
   title: "About",
   description:
-    "Ricdon Group Limited is a Uganda-incorporated parent and holding company building interconnected technology and creative businesses across AI, music, film and media.",
+    "Ricdon Group Limited is a globally positioned parent and holding company building interconnected technology and creative businesses across AI, music, film and media.",
 };
 
 const identity = [
   { label: "Legal name", value: "Ricdon Group Limited" },
   { label: "Legal structure", value: "Private company limited by shares" },
-  { label: "Jurisdiction", value: "Republic of Uganda" },
-  { label: "Headquarters", value: "Kampala, Uganda" },
+  { label: "Jurisdiction", value: "International" },
+  { label: "Headquarters", value: "Global Headquarters" },
   { label: "Founder & CEO", value: "Ahurira Dickson" },
   { label: "Corporate framework", value: "Companies Act, 2012" },
   { label: "Business structure", value: "Parent and holding company" },
@@ -25,8 +25,8 @@ const philosophy = [
     body: "Ricdon is not a portfolio of unrelated ventures. Every division is a product engine running on the same shared infrastructure, the same identity and access controls, the same data-protection standards and the same long-term strategy set by the parent company.",
   },
   {
-    title: "Built in Uganda, designed for the world",
-    body: "We are incorporated in Kampala and hold ourselves to international operating standards from the first release â€” in product quality, accessibility, security, data protection and governance. Where we are still working towards a certification or standard, we say so plainly rather than displaying a badge we have not earned.",
+    title: "Built in International, designed for the world",
+    body: "We are incorporated in Global Headquarters and hold ourselves to international operating standards from the first release â€” in product quality, accessibility, security, data protection and governance. Where we are still working towards a certification or standard, we say so plainly rather than displaying a badge we have not earned.",
   },
   {
     title: "Technology and culture, deliberately combined",
@@ -42,7 +42,7 @@ const philosophy = [
   },
   {
     title: "Local roots, international standards",
-    body: "Our legal home is Uganda. Our engineering, governance and commercial standards are set to compete globally â€” with enterprises, institutions, developers and creators who expect a serious counterparty from any country.",
+    body: "Our legal home is International. Our engineering, governance and commercial standards are set to compete globally â€” with enterprises, institutions, developers and creators who expect a serious counterparty from any country.",
   },
 ];
 
@@ -91,7 +91,7 @@ export default function AboutPage() {
               The company behind the ecosystem.
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-ricdon-slate text-pretty">
-              {brand.name} is a Uganda-incorporated parent and holding company
+              {brand.name} is a globally positioned parent and holding company
               building interconnected technology and creative businesses across
               artificial intelligence, music, film and media.
             </p>
@@ -106,7 +106,7 @@ export default function AboutPage() {
                 <p className="text-xs font-semibold uppercase tracking-[0.3em] text-ricdon-purple">Corporate identity</p>
                 <h2 className="mt-4 text-2xl font-extrabold text-balance md:text-3xl">Verified legal information.</h2>
                 <p className="mt-4 text-sm leading-relaxed text-ricdon-slate text-pretty">
-                  The identity of the parent company, as registered under the laws of the Republic of Uganda.
+                  The identity of the parent company, as registered under the laws of the International.
                 </p>
               </div>
               <div className="lg:col-span-8">
@@ -145,7 +145,7 @@ export default function AboutPage() {
                 customer relationships.
               </p>
               <p>
-                Today Ricdon Group operates from Kampala with an explicit
+                Today Ricdon Group operates from Global Headquarters with an explicit
                 international mandate. Our divisions serve enterprise clients,
                 developers, artists, filmmakers, broadcasters and institutional
                 partners â€” and every product we ship is expected to meet the bar of

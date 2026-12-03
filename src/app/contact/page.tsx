@@ -64,7 +64,7 @@ export default function ContactPage() {
               </div>
               <div className="grid grid-cols-1 gap-1 px-6 py-4 sm:grid-cols-3 sm:gap-4">
                 <dt className="text-xs font-semibold uppercase tracking-widest text-ricdon-slate">Headquarters</dt>
-                <dd className="text-sm font-medium sm:col-span-2">Kampala, Republic of Uganda</dd>
+                <dd className="text-sm font-medium sm:col-span-2">Global Headquarters, International</dd>
               </div>
             </dl>
           </div>

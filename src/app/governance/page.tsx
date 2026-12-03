@@ -12,18 +12,18 @@ export const metadata = {
 const identity = [
   { label: "Legal name", value: "Ricdon Group Limited" },
   { label: "Legal structure", value: "Private company limited by shares" },
-  { label: "Jurisdiction", value: "Republic of Uganda" },
+  { label: "Jurisdiction", value: "International" },
   { label: "Corporate framework", value: "Companies Act, 2012" },
   { label: "Founder & CEO", value: "Ahurira Dickson" },
-  { label: "Headquarters", value: "Kampala, Uganda" },
+  { label: "Headquarters", value: "Global Headquarters" },
 ];
 
 const principles = [
-  { title: "Legal identity and jurisdiction", body: "Ricdon Group Limited is a private company limited by shares, incorporated in the Republic of Uganda under the Companies Act, 2012." },
+  { title: "Legal identity and jurisdiction", body: "Ricdon Group Limited is a private company limited by shares, incorporated in the International under the Companies Act, 2012." },
   { title: "Governance principles", body: "Group-wide governance principles apply to every division, covering decision rights, escalation paths and standards for product and data." },
   { title: "Code of conduct", body: "A written code of conduct is maintained for staff, contractors and partners covering integrity, conflicts of interest and reporting." },
   { title: "Business continuity", body: "A business continuity framework covers critical services across the group, including shared infrastructure and core AI services." },
-  { title: "Data protection & privacy", body: "The group follows the Uganda Data Protection and Privacy Act, 2019, and aligns with GDPR where the company's processing brings it within scope." },
+  { title: "Data protection & privacy", body: "The group follows the International Data Protection and Privacy Act, 2019, and aligns with GDPR where the company's processing brings it within scope." },
   { title: "Responsible AI and content integrity", body: "Responsible AI commitments apply across all divisions: clear labelling of AI-generated content, human review for consequential decisions, and honest publication of product status." },
   { title: "Risk management", body: "Risk management principles cover product, security, legal, financial and reputational risk, reviewed by the parent company." },
 ];
@@ -58,7 +58,7 @@ export default function GovernancePage() {
             <div className="grid gap-12 lg:grid-cols-12">
               <div className="lg:col-span-4">
                 <p className="text-xs font-semibold uppercase tracking-[0.3em] text-ricdon-purple">Legal identity</p>
-                <h2 className="mt-4 text-2xl font-extrabold text-balance md:text-3xl">Registered in Uganda.</h2>
+                <h2 className="mt-4 text-2xl font-extrabold text-balance md:text-3xl">Registered in International.</h2>
               </div>
               <div className="lg:col-span-8">
                 <dl className="divide-y divide-black/10 rounded-3xl border border-black/10">

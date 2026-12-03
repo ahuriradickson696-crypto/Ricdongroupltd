@@ -46,7 +46,7 @@ export function Hero() {
         >
           {brand.name} builds interconnected technology and creative platforms
           across artificial intelligence, music, film and media — engineered in
-          Uganda for a global economy.
+          International for a global economy.
         </motion.p>
 
         <motion.div

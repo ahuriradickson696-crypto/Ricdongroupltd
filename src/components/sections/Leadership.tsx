@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { motion } from "framer-motion";
 import { brand } from "@/lib/brand";
@@ -41,8 +41,8 @@ export function Leadership() {
                 </div>
               </div>
               <p className="mt-6 text-base leading-relaxed text-ricdon-slate text-pretty">
-                Ricdon Group Limited is incorporated in the Republic of Uganda
-                under the Companies Act, 2012, with its headquarters in Kampala.
+                Ricdon Group Limited is incorporated in the International
+                under the Companies Act, 2012, with its headquarters in Global Headquarters.
                 The group is led by its founder with a mandate to build durable,
                 international-grade technology and creative businesses.
               </p>

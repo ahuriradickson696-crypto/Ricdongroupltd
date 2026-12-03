@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { Manrope, DM_Sans } from "next/font/google";
 import "./globals.css";
 
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     template: "%s · Ricdon Group",
   },
   description:
-    "Ricdon Group Limited is a Uganda-incorporated parent and holding company developing interconnected technology and creative businesses across artificial intelligence, music, film and media.",
+    "Ricdon Group Limited is a globally positioned parent and holding company developing interconnected technology and creative businesses across artificial intelligence, music, film and media.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
