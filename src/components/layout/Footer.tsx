@@ -1,4 +1,4 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import { Logo } from "@/components/brand/Logo";
 import { mainNav, divisionNav } from "@/lib/navigation";
 import { brand } from "@/lib/brand";
@@ -53,10 +53,10 @@ export function Footer() {
               Legal
             </h4>
             <ul className="space-y-3 text-sm text-white/70">
-              <li>Privacy Policy</li>
-              <li>Cookie Policy</li>
-              <li>Terms of Service</li>
-              <li>Intellectual Property</li>
+              <li><a href="/privacy" className="hover:text-white transition">Privacy Policy</a></li>
+              <li><a href="/cookies" className="hover:text-white transition">Cookie Policy</a></li>
+              <li><a href="/terms" className="hover:text-white transition">Terms of Service</a></li>
+              <li><a href="/intellectual-property" className="hover:text-white transition">Intellectual Property</a></li>
             </ul>
           </div>
         </div>
